@@ -1,0 +1,14 @@
+langchain-groq
+langchain
+python_dotenv
+langchain_community
+streamlit
+langchain_core
+langchain-google-genai
+langchain-text-splitters
+langchain-community 
+langchain-core
+faiss-cpu
+langchain-chroma
+chromadb
+langchain-huggingface
